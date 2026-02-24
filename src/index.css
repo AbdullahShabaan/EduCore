@@ -1,0 +1,555 @@
+@import url("https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600;700&family=Inter:wght@100..900&family=Poppins:wght@100..900&family=Sora:wght@100..800&family=Unbounded:wght@200..900&family=Cairo:wght@300..900&display=swap");
+
+@import "tailwindcss";
+
+/* Enable class-based dark mode for Tailwind v4 */
+@variant dark (&:where(.dark, .dark *));
+
+* {
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  font-family: var(--Poppins-font);
+}
+
+:root {
+  --prim-color: #066dca;
+  --prim-light: #f3f9ff;
+  --text-color: #222e48;
+  --pera-color: #404a60;
+  --secondary-color: #f37739;
+  --white: #fff;
+  --black: #000;
+  --ChakraPetch-font: "Chakra Petch", sans-serif;
+  --Inter-font: "Inter", sans-serif;
+  --Poppins-font: "Poppins", sans-serif;
+  --Unbounded-font: "Unbounded", sans-serif;
+  --Sora-font: "Sora", sans-serif;
+  --Cairo-font: "Cairo", sans-serif;
+  --transition-fast: 0.3s ease-in-out;
+  --transition-slow: 0.5s ease-in-out;
+
+  /* Light Mode Colors */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f3f9ff;
+  --bg-card: #ffffff;
+  --border-color: #e5e7eb;
+  --text-primary: #222e48;
+  --text-secondary: #576070;
+  --text-muted: #9ca3af;
+  --nav-bg: rgba(255, 255, 255, 0.95);
+  --sidebar-bg: #ffffff;
+  --input-bg: #ffffff;
+}
+
+/* Dark Mode Variables */
+.dark {
+  --bg-primary: #0f172a;
+  --bg-secondary: #1e293b;
+  --bg-card: #1e293b;
+  --border-color: #334155;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --nav-bg: rgba(15, 23, 42, 0.98);
+  --sidebar-bg: #1e293b;
+  --input-bg: #334155;
+}
+
+/* Font utility classes */
+.sora-font {
+  font-family: var(--Sora-font);
+}
+.poppins-font {
+  font-family: var(--Poppins-font);
+}
+.inter-font {
+  font-family: var(--Inter-font);
+}
+.chakrapetch-font {
+  font-family: var(--ChakraPetch-font);
+}
+.unbounded-font {
+  font-family: var(--Unbounded-font);
+}
+.cairo-font {
+  font-family: var(--Cairo-font);
+}
+
+body {
+  overflow-x: hidden;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Dark mode global overrides */
+.dark body {
+  background-color: var(--bg-primary);
+}
+
+/* === DARK MODE COMPONENT OVERRIDES === */
+
+/* Navbar */
+.dark .nav {
+  background-color: var(--nav-bg) !important;
+  border-color: #334155 !important;
+}
+
+.dark .nav h1,
+.dark .nav-menu li a {
+  color: var(--text-primary) !important;
+}
+
+.dark .nav .user,
+.dark .open-sidebar {
+  background-color: #1e293b !important;
+  color: #f1f5f9 !important;
+}
+
+.dark .lang-btn {
+  background-color: #1e293b !important;
+  color: #60a5fa !important;
+  border-color: #334155 !important;
+}
+
+/* Sidebar */
+.dark .sidebar {
+  background-color: var(--sidebar-bg) !important;
+}
+
+.dark .sidebar h1 {
+  color: var(--text-primary) !important;
+}
+
+.dark .sidebar li a {
+  color: var(--text-primary) !important;
+  border-color: #334155 !important;
+}
+
+/* Sections & Backgrounds */
+.dark .bg-white,
+.dark [class*="bg-white"] {
+  background-color: var(--bg-card) !important;
+}
+
+.dark [class*="bg-\[#f3f9ff\]"],
+.dark .bg-light,
+.dark .section-banner {
+  background-color: var(--bg-secondary) !important;
+}
+
+.dark .text-\[#222e48\],
+.dark .text-\[#13203b\] {
+  color: var(--text-primary) !important;
+}
+
+.dark .text-\[#576070\],
+.dark .text-\[#404a60\] {
+  color: var(--text-secondary) !important;
+}
+
+.dark .text-gray-500,
+.dark .text-gray-400 {
+  color: var(--text-muted) !important;
+}
+
+.dark .border-gray-100,
+.dark .border-gray-200,
+.dark .border-gray-50 {
+  border-color: var(--border-color) !important;
+}
+
+.dark .shadow-xl,
+.dark .shadow-2xl,
+.dark .shadow-lg {
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.4) !important;
+}
+
+/* Cards in dark mode */
+.dark .blog-item,
+.dark .feature-item,
+.dark .contact-item {
+  background-color: var(--bg-card) !important;
+  border-color: var(--border-color) !important;
+}
+
+/* Forms in dark mode */
+.dark input,
+.dark textarea,
+.dark select {
+  background-color: var(--input-bg) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: var(--text-muted) !important;
+}
+
+/* Footer dark mode */
+.dark .footer,
+.dark .footer-area {
+  background-color: var(--bg-secondary) !important;
+}
+
+/* Hero section dark mode overlay */
+.dark .hero {
+  background-color: #0f172a;
+}
+.dark .hero::after {
+  display: none;
+}
+
+/* Hide white cloud/wave decorative images in dark mode */
+.dark .feature::after,
+.dark .our-achievements::after,
+.dark .courses::after,
+.dark .articles::after,
+.dark .why-choose-us::after {
+  display: none;
+}
+
+/* Dark feature section background */
+.dark .feature {
+  background-color: #1e293b !important;
+}
+
+/* Dark articles / courses alt section */
+.dark .articles,
+.dark .courses {
+  background-color: #1e293b !important;
+}
+
+/* =============================== */
+
+
+.element1 {
+  animation: roatation 8s linear infinite;
+}
+@keyframes roatation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.element2 {
+  animation: scalation 8s linear infinite;
+}
+@keyframes scalation {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(0.5);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+.element3 {
+  animation: walking 10s linear infinite;
+}
+@keyframes walking {
+  0% {
+    transform: translate(0px) rotate(0deg);
+  }
+  50% {
+    transform: translate(100px) rotate(180deg);
+  }
+
+  100% {
+    transform: translate(0px) rotate(360deg);
+  }
+}
+.element4 {
+  animation: walking 10s linear infinite;
+}
+.element5 {
+  animation: scalation 8s linear infinite;
+}
+
+/* Navbar */
+.nav-logo {
+  font-family: var(--Unbounded-font);
+}
+
+.nav-menu li {
+  position: relative;
+}
+
+.nav-menu li a {
+  position: relative;
+  z-index: 2;
+  color: var(--text-color);
+  padding: 12px 10px;
+  transition: color var(--transition-fast);
+}
+
+.nav-menu li::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 0;
+  background-color: var(--prim-color);
+  transition: height var(--transition-fast);
+  z-index: 1;
+}
+
+.nav-menu li:hover::after {
+  height: 100%;
+}
+
+.nav-menu li:hover a {
+  color: #fff;
+}
+
+/* ===== SIDEBAR (LTR - Default) ===== */
+.sidebar {
+  height: 100%;
+  width: 35%;
+  box-shadow: 10px 0px 30px #00000041;
+  position: fixed;
+  top: 0;
+  left: -100%;
+  background: var(--sidebar-bg);
+  z-index: 9999;
+  padding: 30px;
+  transition: all 0.4s cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+.sidebar.active {
+  left: 0;
+}
+
+/* ===== SIDEBAR (RTL - Arabic) ===== */
+.sidebar.sidebar-rtl {
+  left: auto;
+  right: -100%;
+  box-shadow: -10px 0px 30px #00000041;
+}
+
+.sidebar.sidebar-rtl.active {
+  right: 0;
+  left: auto;
+}
+
+@media screen and (max-width: 991.98px) {
+  .sidebar {
+    width: 50%;
+  }
+}
+@media screen and (max-width: 767.98px) {
+  .sidebar {
+    width: 75%;
+  }
+}
+@media screen and (max-width: 575.98px) {
+  .sidebar {
+    width: 100%;
+  }
+}
+
+/* Sidebar overlay */
+.sidebar-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 9998;
+  backdrop-filter: blur(2px);
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Hero section */
+.hero {
+  background-image: url(../public/Images/hero-bg.png);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 350px;
+  background-image: url(../public/Images/cloud-shap-img1.png);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+}
+@media screen and (max-width:767.98px) {
+    .hero::after{
+        height: 250px;
+    }
+}
+
+/* Feature Section */
+
+.feature{
+  position: relative;
+  background: #f3f9ff;
+}
+.feature::after{
+  content: '';
+  position: absolute;
+  top: -50px;
+  left: 0;
+  width: 100%;
+  height: 150px;
+  background-image: url(../public/Images/cloud-shap-img2.png);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+}
+
+.feature-item:hover .feature-icon img {
+  animation: bounce 1s;
+}
+@keyframes  bounce {
+    0%,
+    20%,
+    53%,
+    100%{
+      transform: translateZ(0);
+    }
+    40%,
+    43%{
+      transform: translate3d(0, -30px, 0) scale(1.1);
+    }
+    80%{
+      transform: translateZ(0) scaleY(0.95);
+    }
+    90%{
+      transform: translate3d(0, -4px, 0) scaleY(1.02);
+    }
+}
+
+.feature-wrapper {
+  padding: 30px 0 !important;
+}
+
+/* Our Achievements */
+
+.our-achievements::after{
+  content: '';
+  position: absolute;
+  top: -250px;
+  left: 0;
+  width: 100%;
+  height: 250px;
+  background-image: url(../public/Images/cloud-shap-img1.png);
+}
+.achievements-item:hover .achievements-icon i {
+  animation: wobble 1s ease-in-out;
+}
+
+@keyframes wobble {
+  0%{
+    transform: translateZ(0);
+  }
+  15%{
+    transform: translate3d(-25%, 0, 0) rotate(-5deg);
+  }
+  30%{
+    transform: translate3d(20%, 0, 0) rotate(3deg);
+  }
+  45%{
+    transform: translate3d(-15%, 0, 0) rotate(-3deg);
+  }
+  75%{
+    transform: translate3d(-5%, 0, 0) rotate(-1deg);
+  }
+
+  100% {
+    transform: translateZ(0);
+  }
+}
+
+/* Courses */
+
+.courses::after {
+  content: '';
+  position: absolute;
+  top: -50px;
+  left: 0;
+  width: 100%;
+  height: 150px;
+  background-image: url(../public/Images/cloud-shap-img2.png);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  z-index: 0;
+}
+
+/* why-choose-us */
+
+.why-choose-us::after{
+  content: '';
+  position: absolute;
+  top: -250px;
+  left: 0;
+  width: 100%;
+  height: 250px;
+}
+
+/* Articles */
+
+.articles {
+  position: relative;
+}
+.articles::after{
+  content: '';
+  position: absolute;
+  top: -100px;
+  right: 0;
+  left: 0;
+  width: 100%;
+  height: 250px;
+  background-image: url(../public/Images/cloud-shap-img2.png);
+}
+
+@media screen and (max-width:991.98px) {
+  .articles::after{
+    top: -78px;
+    height: 250px;
+  }
+}
+
+/* Contact page */
+.user-image img{
+  margin: 0 -10px;
+}
+.contact::after{
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url(/public/Images/wave-bg.png);
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: cover;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.5s ease-out forwards;
+}

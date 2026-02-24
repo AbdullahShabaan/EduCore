@@ -1,0 +1,222 @@
+{
+  "Categories": {
+    "en": ["All", "Primary", "Middle", "Secondary"],
+    "ar": ["الكل", "الابتدائي", "الإعدادي", "الثانوي"]
+  },
+  "Courses": {
+    "Primary": [
+      {
+        "id": "p1",
+        "title_en": "Arabic Language – Grade 4",
+        "title_ar": "اللغة العربية – الصف الرابع",
+        "subject_en": "Arabic Language",
+        "subject_ar": "اللغة العربية",
+        "grade_en": "Grade 4",
+        "grade_ar": "الصف الرابع",
+        "lessons": 12,
+        "duration_en": "6 Weeks",
+        "duration_ar": "٦ أسابيع",
+        "level_en": "Beginner",
+        "level_ar": "مبتدئ",
+        "rating": 4.8,
+        "reviews": "1.2k",
+        "instructor_en": "Mr. Mohamed Khaled",
+        "instructor_ar": "أ/ محمد خالد",
+        "InstructorImage": "Images/course-user.jpg",
+        "CourseImage": "Images/academic-course-image-01.jpg",
+        "desc_en": "Foundations of Arabic grammar, reading comprehension, and composition for 4th graders.",
+        "desc_ar": "أساسيات قواعد اللغة العربية والفهم والتعبير لطلاب الصف الرابع.",
+        "lessonList": [
+          {
+            "id": "p1-l1",
+            "lessonTitle_en": "Introduction to Grammar",
+            "lessonTitle_ar": "مقدمة في النحو",
+            "videoUrl": "https://www.youtube.com/embed/nU-IIXBWln4",
+            "quiz": [
+              {
+                "question_en": "What is the subject in 'The boy plays'?",
+                "question_ar": "ما هو الفاعل في جملة 'يلعب الولد'؟",
+                "options_en": ["Boy", "Plays", "The", "In"],
+                "options_ar": ["الولد", "يلعب", "في", "الـ"],
+                "correctAnswer_en": "Boy",
+                "correctAnswer_ar": "الولد"
+              },
+              {
+                "question_en": "Which of these is a verb?",
+                "question_ar": "أي من هذه الكلمات فعل؟",
+                "options_en": ["Apple", "Runs", "Blue", "Fast"],
+                "options_ar": ["تفاح", "يجري", "أزرق", "سريع"],
+                "correctAnswer_en": "Runs",
+                "correctAnswer_ar": "يجري"
+              }
+            ]
+          },
+          {
+            "id": "p1-l2",
+            "lessonTitle_en": "Reading Comprehension Basics",
+            "lessonTitle_ar": "أساسيات الفهم القرائي",
+            "videoUrl": "https://www.youtube.com/embed/nU-IIXBWln4",
+            "quiz": [
+              {
+                "question_en": "What is the title of the story?",
+                "question_ar": "ما هو عنوان القصة؟",
+                "options_en": ["The Cat", "The Dog", "The Bird", "The Fish"],
+                "options_ar": ["القطة", "الكلب", "العصفور", "السمكة"],
+                "correctAnswer_en": "The Cat",
+                "correctAnswer_ar": "القطة"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "title_en": "Mathematics – Grade 5",
+        "title_ar": "الرياضيات – الصف الخامس",
+        "subject_en": "Mathematics",
+        "subject_ar": "الرياضيات",
+        "grade_en": "Grade 5",
+        "grade_ar": "الصف الخامس",
+        "lessons": 15,
+        "duration_en": "8 Weeks",
+        "duration_ar": "٨ أسابيع",
+        "level_en": "Beginner",
+        "level_ar": "مبتدئ",
+        "rating": 4.7,
+        "reviews": "2.1k",
+        "instructor_en": "Mrs. Sara Ahmed",
+        "instructor_ar": "أ/ سارة أحمد",
+        "InstructorImage": "Images/course-user.jpg",
+        "CourseImage": "Images/academic-course-image-02.jpg",
+        "desc_en": "Multiplication, division, fractions and basic geometry for 5th grade students.",
+        "desc_ar": "الضرب والقسمة والكسور والهندسة الأساسية لطلاب الصف الخامس.",
+        "lessonList": [
+          {
+            "id": "p2-l1",
+            "lessonTitle_en": "Multiplication Basics",
+            "lessonTitle_ar": "أساسيات الضرب",
+            "videoUrl": "https://www.youtube.com/embed/vLqTf2b6GZw",
+            "quiz": [
+              {
+                "question_en": "What is 5 x 5?",
+                "question_ar": "ما هو ناتج ٥ × ٥؟",
+                "options_en": ["10", "20", "25", "30"],
+                "options_ar": ["١٠", "٢٠", "٢٥", "٣٠"],
+                "correctAnswer_en": "25",
+                "correctAnswer_ar": "٢٥"
+              }
+            ]
+          },
+          {
+            "id": "p2-l2",
+            "lessonTitle_en": "Introduction to Fractions",
+            "lessonTitle_ar": "مقدمة في الكسور",
+            "videoUrl": "https://www.youtube.com/embed/vLqTf2b6GZw",
+            "quiz": [
+              {
+                "question_en": "What is 1/2 of 10?",
+                "question_ar": "ما هو نصف الـ ١٠؟",
+                "options_en": ["2", "4", "5", "6"],
+                "options_ar": ["٢", "٤", "٥", "٦"],
+                "correctAnswer_en": "5",
+                "correctAnswer_ar": "٥"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Middle": [
+      {
+        "id": "m1",
+        "title_en": "Science – Grade 2 Middle",
+        "title_ar": "العلوم – الصف الثاني الإعدادي",
+        "subject_en": "Science",
+        "subject_ar": "العلوم",
+        "grade_en": "Grade 2 Middle",
+        "grade_ar": "الصف الثاني الإعدادي",
+        "lessons": 18,
+        "duration_en": "9 Weeks",
+        "duration_ar": "٩ أسابيع",
+        "level_en": "Intermediate",
+        "level_ar": "متوسط",
+        "rating": 4.9,
+        "reviews": "3.5k",
+        "instructor_en": "Dr. Ahmed Mansour",
+        "instructor_ar": "د/ أحمد منصور",
+        "InstructorImage": "Images/course-user.jpg",
+        "CourseImage": "Images/academic-course-image-02.jpg",
+        "desc_en": "Matter, energy, living organisms, and the solar system for middle school students.",
+        "desc_ar": "المادة والطاقة والكائنات الحية والمجموعة الشمسية لطلاب الإعداد.",
+        "lessonList": [
+          {
+            "id": "m1-l1",
+            "lessonTitle_en": "States of Matter",
+            "lessonTitle_ar": "حالات المادة",
+            "videoUrl": "https://www.youtube.com/embed/vLqTf2b6GZw",
+            "quiz": [
+              {
+                "question_en": "Which of these is a solid?",
+                "question_ar": "أي من هذه مادة صلبة؟",
+                "options_en": ["Water", "Ice", "Air", "Steam"],
+                "options_ar": ["ماء", "ثلج", "هواء", "بخار"],
+                "correctAnswer_en": "Ice",
+                "correctAnswer_ar": "ثلج"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Secondary": [
+      {
+        "id": "s1",
+        "title_en": "Physics – Grade 1 Secondary",
+        "title_ar": "الفيزياء – الصف الأول الثانوي",
+        "subject_en": "Physics",
+        "subject_ar": "الفيزياء",
+        "grade_en": "Grade 1 Secondary",
+        "grade_ar": "الصف الأول الثانوي",
+        "lessons": 20,
+        "duration_en": "10 Weeks",
+        "duration_ar": "١٠ أسابيع",
+        "level_en": "Advanced",
+        "level_ar": "متقدم",
+        "rating": 4.9,
+        "reviews": "5.2k",
+        "instructor_en": "Mr. Yasser Abdelrahman",
+        "instructor_ar": "أ/ ياسر عبد الرحمن",
+        "InstructorImage": "Images/course-user.jpg",
+        "CourseImage": "Images/academic-course-image-04.jpg",
+        "desc_en": "Mechanics, kinematics, Newton's laws, and wave motion for 1st secondary students.",
+        "desc_ar": "الميكانيكا والحركة وقوانين نيوتن وحركة الموجات لطلاب الصف الأول الثانوي.",
+        "lessonList": [
+          {
+            "id": "s1-l1",
+            "lessonTitle_en": "Motion and Kinematics",
+            "lessonTitle_ar": "الحركة والكينماتيكا",
+            "videoUrl": "https://www.youtube.com/embed/nU-IIXBWln4",
+            "quiz": [
+              {
+                "question_en": "What is the SI unit of force?",
+                "question_ar": "ما هي وحدة القوة في النظام الدولي؟",
+                "options_en": ["Joule", "Newton", "Watt", "Pascal"],
+                "options_ar": ["جول", "نيوتن", "واط", "باسكال"],
+                "correctAnswer_en": "Newton",
+                "correctAnswer_ar": "نيوتن"
+              },
+              {
+                "question_en": "Which of these is a vector quantity?",
+                "question_ar": "أي من هذه كمية متجهة؟",
+                "options_en": ["Speed", "Time", "Mass", "Velocity"],
+                "options_ar": ["السرعة", "الزمن", "الكتلة", "التعجيل"],
+                "correctAnswer_en": "Velocity",
+                "correctAnswer_ar": "التعجيل"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
